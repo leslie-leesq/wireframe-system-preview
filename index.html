@@ -1,22 +1,21 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>线序 · 原型规范工作台</title>
-    
-    <meta name="description" content="帮助设计师快速制作优质原型规范，以轻柔线条和清晰重点呈现设计方案，提升沟通与协作效率。">
-    <meta name="robots" content="noindex, nofollow">
-    <link rel="icon" href="/wireframe-system-preview/favicon.png">
-    <meta property="og:title" content="Figma Make App">
-    <meta property="og:description" content="帮助设计师快速制作优质原型规范，以轻柔线条和清晰重点呈现设计方案，提升沟通与协作效率。">
-    <script type="module" crossorigin src="/wireframe-system-preview/assets/index-CMnzMYV0.js"></script>
-    <link rel="stylesheet" crossorigin href="/wireframe-system-preview/assets/index-CYXWn6nj.css">
-  </head>
-  <body>
-    
-    <div id="root"></div>
-    
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://leslie-leesq.github.io/wireframe-system/">
+  <title>线序 · 原型规范工作台</title>
+</head>
+<body>
+  <main><a id="preview-link" href="/wireframe-system/">打开线序的新地址</a></main>
+  <script>
+    const link = document.getElementById('preview-link');
+    const destination = new URL(link.href);
+    destination.search = window.location.search;
+    destination.hash = window.location.hash;
+    link.href = destination.href;
+    window.location.replace(destination.href);
+  </script>
+</body>
 </html>
